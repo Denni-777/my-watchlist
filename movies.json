@@ -138,7 +138,7 @@
     "cover": "https://pad.mymovies.it/filmclub/2024/04/151/locandina.jpg",
     "duration": "1h 44m",
     "trailer": "https://youtu.be/QLz4PcVUMkE?si=IH4ydTjs8-AGaber",
-    "plot": "Il secondo capitolo basato sul celebre videogioco Five Nights at Freddy's." 
+    "plot": "Il secondo capitolo basato sul celebre videogioco Five Nights at Freddy's."
   },
   {
     "title": "Trap",
@@ -219,6 +219,71 @@
     "duration": "1h 40m",
     "trailer": "https://www.youtube.com/watch?v=P9hREa67NLU",
     "plot": "Il passo del diavolo è un horror mockumentary che segue un gruppo di studenti universitari americani che ripercorrono i luoghi e le tracce della misteriosa morte di nove escursionisti russi nel 1959 sui Monti Urali"
+  },
+  {
+    "title": "Crawl - Intrappolati (2019)",
+    "category": "Film - Horror",
+    "cover": "https://m.media-amazon.com/images/M/MV5BNTE4NjJmZDgtMzk4MS00MmYzLWI0YjAtZWU0NTNmMDJhNzI3XkEyXkFqcGc@._V1_.jpg",
+    "duration": "1h 27m",
+    "trailer": "https://www.youtube.com/watch?v=JhddpNf7vGs",
+    "plot": "Durante un violento uragano in Florida, una giovane nuotatrice cerca di salvare il padre ferito, ma entrambi restano intrappolati nella casa allagata e assediati da feroci alligatori."
+  },
+  {
+    "title": "Hokum",
+    "category": "Film - Horror",
+    "cover": "https://m.media-amazon.com/images/M/MV5BYmZhMjBiZWQtZThjZS00NGUwLTk3ZDItZDQ5OGQ0ZmFjYjk2XkEyXkFqcGc@._V1_.jpg",
+    "duration": "1h 47m",
+    "trailer": "https://www.youtube.com/watch?v=RWmbcUd3WcY",
+    "plot": "Uno scrittore si reca in una remota locanda irlandese per spargere le ceneri dei genitori, ritrovandosi perseguitato da visioni inquietanti e dalla leggenda di una strega che infesta la suite nuziale."
+  },
+  {
+    "title": "Weapons",
+    "category": "Film - Horror",
+    "cover": "https://m.media-amazon.com/images/M/MV5BZGU2ZTk1MjEtMGQxZS00OTJjLThjMmItOWYyYTVhYTIxZjM4XkEyXkFqcGc@._V1_.jpg",
+    "duration": "2h 8m",
+    "trailer": "https://www.youtube.com/watch?v=pn3ffzc04r0",
+    "plot": "Quando tutti i bambini di una stessa classe elementare, tranne uno, scompaiono misteriosamente nella stessa notte esattamente alle 2:17, una piccola comunità sconvolta indaga su chi o cosa si nasconda dietro l'accaduto."
+  },
+  {
+    "title": "Mammina",
+    "category": "Film - Horror",
+    "cover": "https://m.media-amazon.com/images/M/MV5BM2IyMjg2YTEtM2Y4OC00MDlmLWE2MjEtNjVkZGM2ZjY3Y2U2XkEyXkFqcGc@._V1_.jpg",
+    "duration": "1h 33m",
+    "trailer": "https://www.youtube.com/watch?v=_uzyoI2rG-Y",
+    "plot": "Una bambina di otto anni, cresciuta in una famiglia attraversata da forti tensioni, si ritrova perseguitata da una sinistre entità soprannaturale che esce dal suo armadio e assume le sembianze della sua vera madre."
+  },
+  {
+    "title": "Werwulf",
+    "category": "Film - Horror",
+    "cover": "https://www.moviedigger.it/wp-content/uploads/2026/07/Werwulf-teaser-poster.jpeg",
+    "duration": "2h",
+    "trailer": "https://www.youtube.com/watch?v=3WCGfsHMDaQ",
+    "plot": "Nell'Inghilterra medievale del XIII secolo, una misteriosa e ferocissima creatura si aggira nelle campagne avvolte dalla nebbia, trasformando le antiche leggende locali sui licantropi in un incubo reale e mortale per gli abitanti di un villaggio isolato.",
+    "in_arrivo": true
+  },
+  {
+    "title": "Finché morte non ci separi",
+    "category": "Film - Horror",
+    "cover": "https://m.media-amazon.com/images/M/MV5BNDljMDc0MGYtMzY2YS00NmVjLWIyOTUtNWI0YzlhYjY4NjE5XkEyXkFqcGc@._V1_.jpg",
+    "duration": "1h 35m",
+    "trailer": "https://www.youtube.com/watch?v=hneSjVtzrRs",
+    "plot": "La prima notte di nozze di una giovane sposa si trasforma in una spietata lotta per la sopravvivenza quando i ricchi ed eccentrici suoceri la costringono a partecipare a una macabra partita a nascondino."
+  },
+  {
+    "title": "Finché morte non ci separi 2",
+    "category": "Film - Horror",
+    "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxCKu00pK_6a1rs0Afwe0rV_h_43buDG2jHyr_hGvU36HTqZenyfU1HtM&s=10",
+    "duration": "1h 48m",
+    "trailer": "https://www.youtube.com/watch?v=c2fu3pNYxus",
+    "plot": "Sopravvissuta al massacro della famiglia Le Domas, Grace deve allearsi con la sorella minore Faith per sfuggire a quattro potentissime dinastie rivali che le danno la caccia in un nuovo gioco mortale per il controllo del mondo."
+  },
+  {
+    "title": "Buddy",
+    "category": "Film - Horror",
+    "cover": "https://m.media-amazon.com/images/M/MV5BMWRkNWJhNjYtY2FkZC00YjFlLWFjMjUtZGFhMjc5MGYyODE4XkEyXkFqcGc@._V1_.jpg",
+    "duration": "1h 36m",
+    "trailer": "https://www.youtube.com/watch?v=q7HcY85B1Hg",
+    "plot": "Un gruppo di bambini resta intrappolato all'interno di un surreale show televisivo per l'infanzia degli anni '90 e deve trovare un modo per fuggire dal suo conduttore, un unicorno arancione all'apparenza allegro che si rivela violentemente tirannico."
   },
   {
     "___SEZIONE___": "==============================================================================================================================================================",
@@ -354,6 +419,14 @@
     "plot": "Un borseggiatore e un agente della CIA si alleano per sventare un complotto terroristico a Parigi."
   },
   {
+    "title": "Street Fighter",
+    "category": "Film - Azione",
+    "cover": "https://m.media-amazon.com/images/M/MV5BMDNmYmIyNTEtODY1MC00N2U4LWFkMjUtZmI4YmZkMDM2ZmM0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "duration": "2h",
+    "trailer": "https://www.youtube.com/watch?v=xd6BwwjlW8g",
+    "plot": "Nel 1993, gli ex compagni di lotta Ryu e Ken vengono reclutati dalla misteriosa Chun-Li per il torneo World Warrior, ritrovandosi al centro di una letale cospirazione che li costringe ad affrontare i demoni del passato e l'uno contro l'altro."
+  },
+  {
     "___SEZIONE___": "==============================================================================================================================================================",
     "___TITOLO___":  "          FILM - THRILLER                ",
     "___SEZIONE___": "=============================================================================================================================================================="
@@ -439,6 +512,14 @@
     "plot": "Dopo una scioccante confessione della moglie su un desiderio tradimento, un medico di New York si avventura in una notte di ossessioni e incontri ambigui, culminando nell'infiltrazione in una pericolosa orgia rituale di una società segreta."
   },
   {
+    "title": "L'Uomo dei sussurri",
+    "category": "Film - Thriller",
+    "cover": "https://m.media-amazon.com/images/M/MV5BOTI1YmY3YTQtYTg2Zi00OTZkLTk3NzQtNjcxNzIzMjk2ODZlXkEyXkFqcGc@._V1_.jpg",
+    "duration": "1h 54m",
+    "trailer": "https://www.youtube.com/watch?v=SUJaBLkAhQE",
+    "plot": "Dopo il rapimento del figlio di otto anni, uno scrittore di gialli vedovo chiede aiuto al padre, un ex detective con cui aveva rotto i rapporti, scoprendo che la scomparsa è legata al vecchio caso di un celebre serial killer."
+  },
+  {
     "___SEZIONE___": "==============================================================================================================================================================",
     "___TITOLO___":  "          FILM - FANTASCIENZA                 ",
     "___SEZIONE___": "=============================================================================================================================================================="
@@ -496,7 +577,7 @@
     "___TITOLO___":  "          FILM - COMMEDIA               ",
     "___SEZIONE___": "=============================================================================================================================================================="
   },
-    {
+  {
     "title": "Il Diavolo veste Prada 2",
     "category": "Film - Commedia",
     "cover": "https://pad.mymovies.it/filmclub/2025/05/154/locandina.jpg",
@@ -543,6 +624,30 @@
     "duration": "1h 47m",
     "trailer": "https://www.youtube.com/watch?v=I8nt4bAx6Z4",
     "plot": "Attori famosi interpretano se stessi mentre affrontano l'apocalisse durante una festa a casa di James Franco."
+  },
+  {
+    "title": "Project X - Una festa che spacca",
+    "category": "Film - Commedia",
+    "cover": "https://m.media-amazon.com/images/M/MV5BMTc1MTk0Njg4OF5BMl5BanBnXkFtZTcwODc0ODkyNw@@._V1_FMjpg_UX1000_.jpg",
+    "duration": "1h 28m",
+    "trailer": "https://www.youtube.com/watch?v=RRnkIZB-ECA",
+    "plot": "Tre anonimi studenti dell'ultimo anno organizzano una festa di compleanno per farsi notare, ma l'evento sfugge completamente di mano trasformandosi in un caos distruttivo e fuori controllo."
+  },
+  {
+    "title": "One Night Only - Quando tutto è possibile",
+    "category": "Film - Commedia",
+    "cover": "https://m.media-amazon.com/images/M/MV5BNjg4MmM2MDktODEwZS00Y2Q3LWI2NjEtNjFmZWMyMWJhYzE2XkEyXkFqcGc@._V1_QL75_UX190_CR0,10,190,281_.jpg",
+    "duration": "1h 42m",
+    "trailer": "https://www.youtube.com/watch?v=FaILT_0ke-0",
+    "plot": "In una New York alternativa in cui i rapporti prematrimoniali sono legali solo per una notte all'anno, due single alla ricerca di un legame autentico continuano a incrociarsi e perdersi tra equivoci e imprevisti notturni."
+  },
+  {
+    "title": "Sul tuo cadavere",
+    "category": "Film - Commedia",
+    "cover": "https://m.media-amazon.com/images/M/MV5BMWU2M2YyNTMtZGM4ZC00MDcwLWI3NmItZWM0YjIyOTEyNDZhXkEyXkFqcGc@._V1_.jpg",
+    "duration": "1h 45m",
+    "trailer": "https://www.youtube.com/watch?v=Q7DacgKXZjA",
+    "plot": "Due coniugi in crisi partono per un weekend in una baita isolata con il segreto obiettivo di uccidersi a vicenda, ma i loro piani vengono stravolti dall'irruzione di una banda di pericolosi criminali evasi."
   },
   {
     "___SEZIONE___": "==============================================================================================================================================================",
@@ -614,6 +719,46 @@
     "plot": "Un adolescente problematico e schizofrenico sopravvive miracolosamente alla caduta di un motore d'aereo sulla sua casa."
   },
   {
+    "title": "The Social - Il prezzo della verità",
+    "category": "Film - Drammatico",
+    "cover": "https://m.media-amazon.com/images/M/MV5BNzhhYWFkZWEtNTc1ZS00ZjNjLWFkM2QtNGJkOGFjYTZlNTYyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "duration": "1h 52m",
+    "trailer": "https://www.youtube.com/watch?v=3haauYQZo9k",
+    "plot": "Nel sequel ideale di The Social Network, un'ingegnera di Facebook collabora in segreto con un giornalista del Wall Street Journal per rivelare all'opinione pubblica i documenti interni e gli effetti dannosi degli algoritmi della piattaforma."
+  },
+  {
+    "title": "Primetime",
+    "category": "Film - Drammatico",
+    "cover": "https://m.media-amazon.com/images/M/MV5BMTcyZGI2NWQtOTU3NS00NTEyLTliNDItNTQyNmFkMGZmZGQzXkEyXkFqcGc@._V1_.jpg",
+    "duration": "1h 50m",
+    "trailer": "https://www.youtube.com/watch?v=oqUNNy-J1Rs",
+    "plot": "Nel 2006 il giornalista televisivo Chris Hansen trasforma la caccia ai predatori sessuali in un fenomeno mediatico con lo show To Catch a Predator, finché un'operazione finita in tragedia non mette a nudo il lato oscuro e spietato dello spettacolo televisivo."
+  },
+  {
+    "title": "The Prestige",
+    "category": "Film - Drammatico",
+    "cover": "https://m.media-amazon.com/images/M/MV5BYTMyODgwZmMtYzM4OS00ZTNkLTliMDEtOTE3ODNjMGQ5NzlmXkEyXkFqcGc@._V1_.jpg",
+    "duration": "2h 10m",
+    "trailer": "https://www.youtube.com/watch?v=R0EX7pO8w50",
+    "plot": "Nella Londra di fine Ottocento, due giovani illusionisti un tempo amici diventano acerrimi rivali dopo un tragico incidente sul palco, dando vita a una sfida ossessiva e spietata per creare il trucco di magia perfetto."
+  },
+  {
+    "title": "Purple Hearts",
+    "category": "Film - Drammatico",
+    "cover": "https://m.media-amazon.com/images/M/MV5BZWZkOTc4MTMtZDRjNC00NTBlLWExNDctNWUxNGE0N2VlODQxXkEyXkFqcGc@._V1_.jpg",
+    "duration": "2h 2m",
+    "trailer": "https://www.youtube.com/watch?v=-PMm5NbO8EA",
+    "plot": "Un'aspirante cantautrice malata di diabete e un Marine indebitato accettano un matrimonio di convenienza per ottenere i sussidi militari, ma una tragedia trasforma presto la loro finta relazione in un sentimento autentico."
+  },
+  {
+    "title": "Scrooge e gli spiriti del Natale",
+    "category": "Film - Drammatico",
+    "cover": "https://m.media-amazon.com/images/M/MV5BNjdlM2ZkMmUtYjk3MS00ZDAxLWEwNjktNDNlZjEyZTQ0NDJiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "duration": "1h 58m",
+    "trailer": "https://www.youtube.com/watch?v=FATCofGu-6k",
+    "plot": "Nella Londra vittoriana della vigilia di Natale, il vecchio e avaro usuraio Ebenezer Scrooge riceve la visita di tre spettri che lo costringono a confrontarsi con il suo passato, il presente e un tetro futuro per avere un'ultima possibilità di redenzione."
+  },
+  {
     "___SEZIONE___": "==============================================================================================================================================================",
     "___TITOLO___":  "          FILM - GIALLO                ",
     "___SEZIONE___": "=============================================================================================================================================================="
@@ -647,7 +792,7 @@
     "___TITOLO___":  "          FILM - CARTONI                ",
     "___SEZIONE___": "=============================================================================================================================================================="
   },
-    {
+  {
     "title": "Minions & Monsters",
     "category": "Cartoni",
     "cover": "https://m.media-amazon.com/images/M/MV5BNDBhOGM4ZDgtMWI2MS00MDFjLWE4MWMtMTM0Y2M5ZjY2NWFlXkEyXkFqcGc@._V1_.jpg",
@@ -736,6 +881,22 @@
     "plot": "Uccelli e maiali devono allearsi quando una nuova minaccia mette in pericolo entrambe le loro isole."
   },
   {
+    "title": "Wildwood - I segreti del bosco proibito",
+    "category": "Cartoni",
+    "cover": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+    "duration": "2h 12m",
+    "trailer": "https://www.youtube.com/watch?v=Hl5_MIyakwU",
+    "plot": "Quando il suo fratellino viene rapito da uno stormo di corvi, la tredicenne Prue si avventura insieme a un compagno di classe in una foresta magica e proibita fuori Portland, popolata da animali parlanti e creature misteriose, per salvarlo."
+  },
+  {
+    "title": "Coyote vs. Acme",
+    "category": "Cartoni",
+    "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDPUnKb0sQjsc1idIvnptP8vFFcdAlsasi6s2PopoW4Ixdt6o60hEQ_Vs&s=10",
+    "duration": "1h 43m",
+    "trailer": "https://www.youtube.com/watch?v=VgTR6dwtsvA",
+    "plot": "Stanco di subire danni a causa dei prodotti difettosi usati per catturare Beep Beep, Willy il Coyote assume uno squattrinato avvocato umano per fare causa in tribunale alla potente ACME Corporation."
+  },
+  {
     "___SEZIONE___": "==============================================================================================================================================================",
     "___TITOLO___":  "          SERIE TV                ",
     "___SEZIONE___": "=============================================================================================================================================================="
@@ -754,7 +915,7 @@
     "cover": "https://www.ibs.it/images/9788842933168_0_0_0_0_0.jpg",
     "duration": "1 Stagione",
     "trailer": "https://www.youtube.com/watch?v=cJaSzT73pA0",
-    "plot": "Segue la giornalista Anna Andrews e il detective Jack Harper, una coppia separata, che si ritrovano al centro delle indagini per un omicidio nella loro città natale, con entrambi che diventano sospettati. "
+    "plot": "Segue la giornalista Anna Andrews e il detective Jack Harper, una coppia separata, che si ritrovano al centro delle indagini per un omicidio nella loro città natale, con entrambi che diventano sospettati."
   },
   {
     "title": "Suits",
@@ -909,6 +1070,30 @@
     "plot": "Le vicende esilaranti di un talentuoso ma immaturo detective della polizia di New York."
   },
   {
+    "title": "Shameless",
+    "category": "Serie TV",
+    "cover": "https://m.media-amazon.com/images/M/MV5BMWUwZjJmYjctYTY3MC00ZTVlLWI1ZGEtNWQzMTFlMTcwMTY2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "duration": "11 Stagioni",
+    "trailer": "https://www.youtube.com/watch?v=4-JIwE6XE4g",
+    "plot": "Nel quartiere povero del South Side di Chicago, i sei figli dell'alcolista egoista e inaffidabile Frank Gallagher devono cavarsela da soli, guidati dalla sorella maggiore Fiona, tra espedienti, drammi quotidiani e caos familiare."
+  },
+  {
+    "title": "La valle dell'Eden",
+    "category": "Serie TV",
+    "cover": "https://m.media-amazon.com/images/M/MV5BNmI2ODMyNjctZTA1MS00ODNhLWI3ZjAtMmE4MDE4OWRjMWZlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "duration": "1 Stagione",
+    "trailer": "https://www.youtube.com/watch?v=7TjjK5RrjBo",
+    "plot": "Nella California di inizio Novecento, la spregiudicata e manipolatrice Cathy crea una profonda frattura tra due fratelli, scatenando una saga familiare segnata da rivalità, segreti e tradimenti attraverso due generazioni."
+  },
+  {
+    "title": "L'Imperatrice",
+    "category": "Serie TV",
+    "cover": "https://m.media-amazon.com/images/M/MV5BYmU0NTk2YWQtOWM5MC00MGIwLWExYTgtYzY1ZGMxNzdlN2UzXkEyXkFqcGc@._V1_.jpg",
+    "duration": "3 Stagioni",
+    "trailer": "https://www.youtube.com/watch?v=BEU3cTyp0ns",
+    "plot": "La ribelle e anticonformista Elisabetta di Baviera sposa l'imperatore d'Austria Francesco Giuseppe, ritrovandosi catapultata nella rigida corte di Vienna tra complotti politici, tensioni familiari e il peso di un intero impero."
+  },
+  {
     "title": "Fallout (Stagione 3)",
     "category": "Serie TV",
     "cover": "https://pbs.twimg.com/media/GyU3dkDasAAJ6rB?format=jpg&name=large",
@@ -955,7 +1140,7 @@
     "cover": "https://m.media-amazon.com/images/M/MV5BMGU0OGE0Y2EtODA2Ny00MmEyLThiY2QtNWQzNTZhODg1NmIxXkEyXkFqcGc@._V1_.jpg",
     "duration": "2 Stagioni",
     "trailer": "https://www.youtube.com/watch?v=UA0654BVHZg",
-    "plot": " La storia segue Alma, una giovane donna insoddisfatta della sua routine. Dopo un grave incidente d'auto, inizia a comunicare con il defunto padre per scoprire la verità sulla sua morte, imparando a manipolare il tempo."
+    "plot": "La storia segue Alma, una giovane donna insoddisfatta della sua routine. Dopo un grave incidente d'auto, inizia a comunicare con il defunto padre per scoprire la verità sulla sua morte, imparando a manipolare il tempo."
   },
   {
     "title": "Hazbin Hotel",
@@ -1058,7 +1243,7 @@
     "trailer": "https://www.youtube.com/watch?v=uKEjWr5sDoY",
     "plot": "Gli attori in difficoltà Simon Williams e Trevor Slattery cercano di guadagnarsi un ruolo nel remake del film di supereroi Wonder Man."
   },
-    {
+  {
     "title": "Spider Noir (serie tv)",
     "category": "MCU",
     "cover": "https://fumettologica.it/wp-content/uploads/2026/02/spider-noir-poster.webp",
@@ -1113,6 +1298,14 @@
     "plot": "Le origini di un supereroe così dedito alla pace mondiale che è disposto a uccidere per ottenerla."
   },
   {
+    "title": "Lanterns (serie tv)",
+    "category": "DCU",
+    "cover": "https://m.media-amazon.com/images/M/MV5BNTRiYzEwNWYtNTIxMi00OWZiLWI3ZjItYzI3ODYzNzc4MGIzXkEyXkFqcGc@._V1_.jpg",
+    "duration": "1 Stagione",
+    "trailer": "https://www.youtube.com/watch?v=WwqZP1yzwSU",
+    "plot": "Due poliziotti intergalattici, la leggendaria Lanterna Verde Hal Jordan e la nuova recluta John Stewart, indagano su un oscuro omicidio nel cuore degli Stati Uniti che li trascina in una vasta cospirazione terrestre."
+  },
+  {
     "title": "The Batman",
     "category": "DCU",
     "cover": "https://m.media-amazon.com/images/M/MV5BMmU5NGJlMzAtMGNmOC00YjJjLTgyMzUtNjAyYmE4Njg5YWMyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
@@ -1162,31 +1355,3 @@
     "in_arrivo": true
   }
 ]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
