@@ -5,14 +5,6 @@
     "___SEZIONE___": "=============================================================================================================================================================="
   },
   {
-    "title": "Backrooms",
-    "category": "Film - Horror",
-    "cover": "https://m.media-amazon.com/images/M/MV5BOWY0ZmIzZDQtZDM5Yi00ZjE0LWJhMzItNDM2OTAxOWNhZDkyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-    "duration": "1h 50m",
-    "trailer": "https://www.youtube.com/watch?v=Glc2LWw_S5g",
-    "plot": "Le Backrooms sono una leggenda del web nata nel 2019 che descrive una dimensione parallela, un labirinto infinito di stanze vuote con pareti gialle e luci ronzanti."
-  },
-  {
     "title": "Scream 7",
     "category": "Film - Horror",
     "cover": "https://www.ingenerecinema.com/wp-content/uploads/2025/10/unnamed-2-scaled.jpg",
@@ -117,14 +109,6 @@
     "plot": "Una famiglia in vacanza viene terrorizzata da un gruppo di doppelgänger assassini."
   },
   {
-    "title": "Don't Worry Darling",
-    "category": "Film - Horror",
-    "cover": "https://www.ilcineocchio.it/cine/wp-content/uploads/2022/05/Dont-Worry-Darling-poster-film-2022.jpg",
-    "duration": "2h 3m",
-    "trailer": "https://youtu.be/62UczCGW-nE?si=Zw0RP1RtH5baK8px",
-    "plot": "Una casalinga degli anni '50 inizia a sospettare che la compagnia del marito nasconda segreti inquietanti."
-  },
-  {
     "title": "Midsommar",
     "category": "Film - Horror",
     "cover": "https://upload.wikimedia.org/wikipedia/en/4/47/Midsommar_%282019_film_poster%29.png",
@@ -147,14 +131,6 @@
     "duration": "1h 45m",
     "trailer": "https://youtu.be/oqIMrn_GNo8?si=l7rqVod-004MfAzt",
     "plot": "Un thriller psicologico ambientato durante un concerto pop."
-  },
-  {
-    "title": "X - A Sexy Horror Story",
-    "category": "Film - Horror",
-    "cover": "https://pad.mymovies.it/filmclub/2022/01/145/locandinapg1.jpg",
-    "duration": "1h 45m",
-    "trailer": "https://youtu.be/dDH_dnnDTs8?si=JTjwzHr4J5y4rRdC",
-    "plot": "Una troupe cinematografica arriva in una fattoria isolata del Texas per girare un film per adulti."
   },
   {
     "title": "So cosa hai fatto",
@@ -253,15 +229,6 @@
     "plot": "Una bambina di otto anni, cresciuta in una famiglia attraversata da forti tensioni, si ritrova perseguitata da una sinistre entità soprannaturale che esce dal suo armadio e assume le sembianze della sua vera madre."
   },
   {
-    "title": "Werwulf",
-    "category": "Film - Horror",
-    "cover": "https://www.moviedigger.it/wp-content/uploads/2026/07/Werwulf-teaser-poster.jpeg",
-    "duration": "2h",
-    "trailer": "https://www.youtube.com/watch?v=3WCGfsHMDaQ",
-    "plot": "Nell'Inghilterra medievale del XIII secolo, una misteriosa e ferocissima creatura si aggira nelle campagne avvolte dalla nebbia, trasformando le antiche leggende locali sui licantropi in un incubo reale e mortale per gli abitanti di un villaggio isolato.",
-    "in_arrivo": true
-  },
-  {
     "title": "Finché morte non ci separi",
     "category": "Film - Horror",
     "cover": "https://m.media-amazon.com/images/M/MV5BNDljMDc0MGYtMzY2YS00NmVjLWIyOTUtNWI0YzlhYjY4NjE5XkEyXkFqcGc@._V1_.jpg",
@@ -284,6 +251,15 @@
     "duration": "1h 36m",
     "trailer": "https://www.youtube.com/watch?v=q7HcY85B1Hg",
     "plot": "Un gruppo di bambini resta intrappolato all'interno di un surreale show televisivo per l'infanzia degli anni '90 e deve trovare un modo per fuggire dal suo conduttore, un unicorno arancione all'apparenza allegro che si rivela violentemente tirannico."
+  },
+  {
+    "title": "Werwulf",
+    "category": "Film - Horror",
+    "cover": "https://www.moviedigger.it/wp-content/uploads/2026/07/Werwulf-teaser-poster.jpeg",
+    "duration": "2h",
+    "trailer": "https://www.youtube.com/watch?v=3WCGfsHMDaQ",
+    "plot": "Nell'Inghilterra medievale del XIII secolo, una misteriosa e ferocissima creatura si aggira nelle campagne avvolte dalla nebbia, trasformando le antiche leggende locali sui licantropi in un incubo reale e mortale per gli abitanti di un villaggio isolato.",
+    "in_arrivo": true
   },
   {
     "___SEZIONE___": "==============================================================================================================================================================",
@@ -578,14 +554,6 @@
     "___SEZIONE___": "=============================================================================================================================================================="
   },
   {
-    "title": "Il Diavolo veste Prada 2",
-    "category": "Film - Commedia",
-    "cover": "https://pad.mymovies.it/filmclub/2025/05/154/locandina.jpg",
-    "duration": "1h 59m",
-    "trailer": "https://youtu.be/DlVqEdP3DS4?si=ULGBLg1XPh8R7DTl",
-    "plot": "Basato sul romanzo del 2013 La vendetta veste Prada: il ritorno del diavolo di Lauren Weisberger."
-  },
-  {
     "title": "Scary Movie 6",
     "category": "Film - Commedia",
     "cover": "https://www.corrierenerd.it/wp-content/uploads/2025/08/scary-movie-6.webp",
@@ -634,14 +602,6 @@
     "plot": "Tre anonimi studenti dell'ultimo anno organizzano una festa di compleanno per farsi notare, ma l'evento sfugge completamente di mano trasformandosi in un caos distruttivo e fuori controllo."
   },
   {
-    "title": "One Night Only - Quando tutto è possibile",
-    "category": "Film - Commedia",
-    "cover": "https://m.media-amazon.com/images/M/MV5BNjg4MmM2MDktODEwZS00Y2Q3LWI2NjEtNjFmZWMyMWJhYzE2XkEyXkFqcGc@._V1_QL75_UX190_CR0,10,190,281_.jpg",
-    "duration": "1h 42m",
-    "trailer": "https://www.youtube.com/watch?v=FaILT_0ke-0",
-    "plot": "In una New York alternativa in cui i rapporti prematrimoniali sono legali solo per una notte all'anno, due single alla ricerca di un legame autentico continuano a incrociarsi e perdersi tra equivoci e imprevisti notturni."
-  },
-  {
     "title": "Sul tuo cadavere",
     "category": "Film - Commedia",
     "cover": "https://m.media-amazon.com/images/M/MV5BMWU2M2YyNTMtZGM4ZC00MDcwLWI3NmItZWM0YjIyOTEyNDZhXkEyXkFqcGc@._V1_.jpg",
@@ -661,22 +621,6 @@
     "duration": "2h 29m",
     "trailer": "https://www.youtube.com/watch?v=nEZq1gcyoD0",
     "plot": "Ispirato alla vita di Marty Reisman, medaglia di bronzo ai mondiali di tennistavolo."
-  },
-  {
-    "title": "Anora",
-    "category": "Film - Drammatico",
-    "cover": "https://m.media-amazon.com/images/M/MV5BYThiN2M0NTItODRmNC00NDhlLWFiYTgtMWM2YTEyYzI3ZTY1XkEyXkFqcGc@._V1_.jpg",
-    "duration": "2h 19m",
-    "trailer": "https://www.youtube.com/watch?v=LsGvnMLqW1Q",
-    "plot": "Una commedia drammatica di Sean Baker su una sex worker."
-  },
-  {
-    "title": "We Live in Time",
-    "category": "Film - Drammatico",
-    "cover": "https://pad.mymovies.it/filmclub/2024/03/084/locandinapg1.jpg",
-    "duration": "1h 47m",
-    "trailer": "https://www.youtube.com/watch?v=BFLvSvk5bys",
-    "plot": "Una storia d'amore profonda e commovente con Andrew Garfield e Florence Pugh."
   },
   {
     "title": "The Social Network",
@@ -743,20 +687,49 @@
     "plot": "Nella Londra di fine Ottocento, due giovani illusionisti un tempo amici diventano acerrimi rivali dopo un tragico incidente sul palco, dando vita a una sfida ossessiva e spietata per creare il trucco di magia perfetto."
   },
   {
-    "title": "Purple Hearts",
-    "category": "Film - Drammatico",
-    "cover": "https://m.media-amazon.com/images/M/MV5BZWZkOTc4MTMtZDRjNC00NTBlLWExNDctNWUxNGE0N2VlODQxXkEyXkFqcGc@._V1_.jpg",
-    "duration": "2h 2m",
-    "trailer": "https://www.youtube.com/watch?v=-PMm5NbO8EA",
-    "plot": "Un'aspirante cantautrice malata di diabete e un Marine indebitato accettano un matrimonio di convenienza per ottenere i sussidi militari, ma una tragedia trasforma presto la loro finta relazione in un sentimento autentico."
-  },
-  {
     "title": "Scrooge e gli spiriti del Natale",
     "category": "Film - Drammatico",
     "cover": "https://m.media-amazon.com/images/M/MV5BNjdlM2ZkMmUtYjk3MS00ZDAxLWEwNjktNDNlZjEyZTQ0NDJiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "duration": "1h 58m",
     "trailer": "https://www.youtube.com/watch?v=FATCofGu-6k",
     "plot": "Nella Londra vittoriana della vigilia di Natale, il vecchio e avaro usuraio Ebenezer Scrooge riceve la visita di tre spettri che lo costringono a confrontarsi con il suo passato, il presente e un tetro futuro per avere un'ultima possibilità di redenzione."
+  },
+  {
+    "___SEZIONE___": "==============================================================================================================================================================",
+    "___TITOLO___":  "          FILM - ROMANTICI                ",
+    "___SEZIONE___": "=============================================================================================================================================================="
+  },
+  {
+    "title": "One Night Only - Quando tutto è possibile",
+    "category": "Film - Romantici",
+    "cover": "https://m.media-amazon.com/images/M/MV5BNjg4MmM2MDktODEwZS00Y2Q3LWI2NjEtNjFmZWMyMWJhYzE2XkEyXkFqcGc@._V1_QL75_UX190_CR0,10,190,281_.jpg",
+    "duration": "1h 42m",
+    "trailer": "https://www.youtube.com/watch?v=FaILT_0ke-0",
+    "plot": "In una New York alternativa in cui i rapporti prematrimoniali sono legali solo per una notte all'anno, due single alla ricerca di un legame autentico continuano a incrociarsi e perdersi tra equivoci e imprevisti notturni."
+  },
+  {
+    "title": "We Live in Time",
+    "category": "Film - Romantici",
+    "cover": "https://pad.mymovies.it/filmclub/2024/03/084/locandinapg1.jpg",
+    "duration": "1h 47m",
+    "trailer": "https://www.youtube.com/watch?v=BFLvSvk5bys",
+    "plot": "Una storia d'amore profonda e commovente con Andrew Garfield e Florence Pugh."
+  },
+  {
+    "title": "Anora",
+    "category": "Film - Romantici",
+    "cover": "https://m.media-amazon.com/images/M/MV5BYThiN2M0NTItODRmNC00NDhlLWFiYTgtMWM2YTEyYzI3ZTY1XkEyXkFqcGc@._V1_.jpg",
+    "duration": "2h 19m",
+    "trailer": "https://www.youtube.com/watch?v=LsGvnMLqW1Q",
+    "plot": "Una commedia drammatica di Sean Baker su una sex worker."
+  },
+  {
+    "title": "Purple Hearts",
+    "category": "Film - Romantici",
+    "cover": "https://m.media-amazon.com/images/M/MV5BZWZkOTc4MTMtZDRjNC00NTBlLWExNDctNWUxNGE0N2VlODQxXkEyXkFqcGc@._V1_.jpg",
+    "duration": "2h 2m",
+    "trailer": "https://www.youtube.com/watch?v=-PMm5NbO8EA",
+    "plot": "Un'aspirante cantautrice malata di diabete e un Marine indebitato accettano un matrimonio di convenienza per ottenere i sussidi militari, ma una tragedia trasforma presto la loro finta relazione in un sentimento autentico."
   },
   {
     "___SEZIONE___": "==============================================================================================================================================================",
@@ -1054,14 +1027,6 @@
     "plot": "Due fratelli viaggiano attraverso l'America cacciando mostri, demoni e altre entità soprannaturali."
   },
   {
-    "title": "Scream Queens",
-    "category": "Serie TV",
-    "cover": "https://m.media-amazon.com/images/I/91NeHI+B9hL._AC_UF894,1000_QL80_.jpg",
-    "duration": "2 Stagioni",
-    "trailer": "https://youtu.be/J5b4zNuLhmI?si=oOLnoC2B4gt7QHxG",
-    "plot": "Una serie antologica horror-comedy che ruota attorno a un killer misterioso in un campus universitario."
-  },
-  {
     "title": "Brooklyn Nine-Nine",
     "category": "Serie TV",
     "cover": "https://m.media-amazon.com/images/I/61HtVcB7oHL._AC_UF1000,1000_QL80_.jpg.jpg",
@@ -1159,14 +1124,6 @@
     "plot": "Le disavventure interdimensionali di uno scienziato pazzo e del suo nipote ansioso."
   },
   {
-    "title": "Death Note",
-    "category": "Serie TV animate",
-    "cover": "https://www.debaser.it/resize.aspx?path=%2Ffiles%2F2020%2F51021.jpg",
-    "duration": "1 Stagione",
-    "trailer": "https://youtu.be/02nS6Fr0NNo?si=rIKWEsJlsNY8VppC",
-    "plot": "Uno studente trova un quaderno che uccide chiunque il cui nome venga scritto su di esso."
-  },
-  {
     "title": "Attack on Titan",
     "category": "Serie TV animate",
     "cover": "https://m.media-amazon.com/images/M/MV5BZjliODY5MzQtMmViZC00MTZmLWFhMWMtMjMwM2I3OGY1MTRiXkEyXkFqcGc@._V1_.jpg",
@@ -1192,20 +1149,12 @@
   },
   {
     "___SEZIONE___": "==============================================================================================================================================================",
-    "___TITOLO___":  "          MCU                ",
+    "___TITOLO___":  "          MCU - FILM                ",
     "___SEZIONE___": "=============================================================================================================================================================="
   },
   {
-    "title": "The Punisher - One last kill (lungometraggio)",
-    "category": "MCU",
-    "cover": "https://m.media-amazon.com/images/M/MV5BNzdkZTRiYjgtYTA3My00NTg4LWI3M2EtZDViNWRhOGM0ODc1XkEyXkFqcGc@._V1_.jpg",
-    "duration": "51m",
-    "trailer": "https://www.youtube.com/watch?v=C0tF6Q5rKYE&vl=it",
-    "plot": "Breve speciale televisivo incentrato su crisi esistenziale, allucinazioni e taglia sulla testa."
-  },
-  {
     "title": "Kraven - Il Cacciatore",
-    "category": "MCU",
+    "category": "MCU - Film",
     "cover": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRffi-oAq_FJa1b-PcCkAEmVnk9wDklEvDPEerHWpKm2Coo5vYW",
     "duration": "2h 7m",
     "trailer": "https://youtu.be/zdzC4v3JUF8?si=GuLMnPa3qsrGgJvg",
@@ -1213,47 +1162,15 @@
   },
   {
     "title": "Morbius",
-    "category": "MCU",
+    "category": "MCU - Film",
     "cover": "https://resizing.flixster.com/QdgkXoEVBbSPngYBIEQorVt3QuY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzg3OWQyOGE0LThmODItNDczNS04MDhjLThiZjQxYzM0YzYwZS5qcGc=",
     "duration": "1h 44m",
     "trailer": "https://youtu.be/6FxUdXgEeVQ?si=8lSxj77FeS5zvFSP",
     "plot": "Un biochimico tenta di curarsi da una rara malattia del sangue, ma si infetta con una forma di vampirismo."
   },
   {
-    "title": "Daredevil Rinascita (serie tv - stagione 2)",
-    "category": "MCU",
-    "cover": "https://pad.mymovies.it/filmclub/2026/01/257/locandina.jpg",
-    "duration": "2 Stagioni",
-    "trailer": "https://www.youtube.com/watch?v=oCrL4f0AIR4",
-    "plot": "La trama si preannuncia come un'intensificazione della lotta urbana a New York."
-  },
-  {
-    "title": "Marvel Zombies (serie tv)",
-    "category": "MCU",
-    "cover": "https://mr.comingsoon.it/rsz/serietv/serie/3790/3790.jpg?preset=pstr300",
-    "duration": "1 stagione",
-    "trailer": "https://youtu.be/nj3HKSjV9W0?si=x1Jql4088bYDxDKO",
-    "plot": "Una nuova generazione di eroi combatte contro un'apocalisse zombie in continua espansione."
-  },
-  {
-    "title": "Wonder Man (serie tv)",
-    "category": "MCU",
-    "cover": "https://pad.mymovies.it/filmclub/2025/10/052/locandina.jpg",
-    "duration": "1 stagione",
-    "trailer": "https://www.youtube.com/watch?v=uKEjWr5sDoY",
-    "plot": "Gli attori in difficoltà Simon Williams e Trevor Slattery cercano di guadagnarsi un ruolo nel remake del film di supereroi Wonder Man."
-  },
-  {
-    "title": "Spider Noir (serie tv)",
-    "category": "MCU",
-    "cover": "https://fumettologica.it/wp-content/uploads/2026/02/spider-noir-poster.webp",
-    "duration": "1 stagione",
-    "trailer": "https://www.youtube.com/watch?v=Q_-YQWqYiRE",
-    "plot": "La serie segue le vicende di Ben Reilly, un investigatore privato segnato dal tempo e dalla sfortuna."
-  },
-  {
     "title": "Avengers: Doomsday",
-    "category": "MCU",
+    "category": "MCU - Film",
     "cover": "https://movieplayer.net-cdn.it/images/2025/12/24/avengers_doomsday.jpg",
     "duration": "TBA",
     "trailer": "https://youtu.be/izoe5Qu7Yms?si=J71gn_V_PRD70Z_b",
@@ -1262,12 +1179,49 @@
   },
   {
     "___SEZIONE___": "==============================================================================================================================================================",
-    "___TITOLO___":  "          DCU                ",
+    "___TITOLO___":  "          MCU - SERIE TV                ",
+    "___SEZIONE___": "=============================================================================================================================================================="
+  },
+  {
+    "title": "Daredevil Rinascita (serie tv - stagione 2)",
+    "category": "MCU - Serie TV",
+    "cover": "https://pad.mymovies.it/filmclub/2026/01/257/locandina.jpg",
+    "duration": "2 Stagioni",
+    "trailer": "https://www.youtube.com/watch?v=oCrL4f0AIR4",
+    "plot": "La trama si preannuncia come un'intensificazione della lotta urbana a New York."
+  },
+  {
+    "title": "Marvel Zombies (serie tv)",
+    "category": "MCU - Serie TV",
+    "cover": "https://mr.comingsoon.it/rsz/serietv/serie/3790/3790.jpg?preset=pstr300",
+    "duration": "1 stagione",
+    "trailer": "https://youtu.be/nj3HKSjV9W0?si=x1Jql4088bYDxDKO",
+    "plot": "Una nuova generazione di eroi combatte contro un'apocalisse zombie in continua espansione."
+  },
+  {
+    "title": "Wonder Man (serie tv)",
+    "category": "MCU - Serie TV",
+    "cover": "https://pad.mymovies.it/filmclub/2025/10/052/locandina.jpg",
+    "duration": "1 stagione",
+    "trailer": "https://www.youtube.com/watch?v=uKEjWr5sDoY",
+    "plot": "Gli attori in difficoltà Simon Williams e Trevor Slattery cercano di guadagnarsi un ruolo nel remake del film di supereroi Wonder Man."
+  },
+  {
+    "title": "Spider Noir (serie tv)",
+    "category": "MCU - Serie TV",
+    "cover": "https://fumettologica.it/wp-content/uploads/2026/02/spider-noir-poster.webp",
+    "duration": "1 stagione",
+    "trailer": "https://www.youtube.com/watch?v=Q_-YQWqYiRE",
+    "plot": "La serie segue le vicende di Ben Reilly, un investigatore privato segnato dal tempo e dalla sfortuna."
+  },
+  {
+    "___SEZIONE___": "==============================================================================================================================================================",
+    "___TITOLO___":  "          DCU - FILM                ",
     "___SEZIONE___": "=============================================================================================================================================================="
   },
   {
     "title": "The Suicide Squad - Missione Suicida",
-    "category": "DCU",
+    "category": "DCU - Film",
     "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_uJVdEhzDLQ0gmXDe857tQsvypl1aecJgGQ&s",
     "duration": "2h 12m",
     "trailer": "https://youtu.be/mrFHQtUycio?si=xcfWSPUjCcyHQOKH",
@@ -1275,7 +1229,7 @@
   },
   {
     "title": "Superman",
-    "category": "DCU",
+    "category": "DCU - Film",
     "cover": "https://pad.mymovies.it/filmclub/2023/03/110/locandinapg2.jpg",
     "duration": "2h 10m",
     "trailer": "https://youtu.be/H8n9GndufaQ?si=EMqVhotTHYv1-Wkw",
@@ -1283,31 +1237,15 @@
   },
   {
     "title": "Supergirl: Woman of Tomorrow",
-    "category": "DCU",
+    "category": "DCU - Film",
     "cover": "https://upload.wikimedia.org/wikipedia/en/thumb/5/58/Supergirl_%282026_film%29_poster.jpg/250px-Supergirl_%282026_film%29_poster.jpg",
     "duration": "TBA",
     "trailer": "https://youtu.be/R3zGpppV7cQ?si=DXCoOIZMJK1rRtLj",
     "plot": "Una versione sci-fi e avventurosa di Supergirl che viaggia per il cosmo."
   },
   {
-    "title": "Peacemaker (serie tv)",
-    "category": "DCU",
-    "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-OwYNITnyUw2cVifg3KZl3OgDyB_fnv63-A&s",
-    "duration": "2 Stagioni",
-    "trailer": "https://youtu.be/zkkTbW3HCd8?si=_wXAgf1zeSGcUS6l",
-    "plot": "Le origini di un supereroe così dedito alla pace mondiale che è disposto a uccidere per ottenerla."
-  },
-  {
-    "title": "Lanterns (serie tv)",
-    "category": "DCU",
-    "cover": "https://m.media-amazon.com/images/M/MV5BNTRiYzEwNWYtNTIxMi00OWZiLWI3ZjItYzI3ODYzNzc4MGIzXkEyXkFqcGc@._V1_.jpg",
-    "duration": "1 Stagione",
-    "trailer": "https://www.youtube.com/watch?v=WwqZP1yzwSU",
-    "plot": "Due poliziotti intergalattici, la leggendaria Lanterna Verde Hal Jordan e la nuova recluta John Stewart, indagano su un oscuro omicidio nel cuore degli Stati Uniti che li trascina in una vasta cospirazione terrestre."
-  },
-  {
     "title": "The Batman",
-    "category": "DCU",
+    "category": "DCU - Film",
     "cover": "https://m.media-amazon.com/images/M/MV5BMmU5NGJlMzAtMGNmOC00YjJjLTgyMzUtNjAyYmE4Njg5YWMyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "duration": "2h 56m",
     "trailer": "https://youtu.be/JKjSqs5czLA?si=ZIDW4AY4Ll7tbtYs",
@@ -1315,7 +1253,7 @@
   },
   {
     "title": "Batman Begins",
-    "category": "DCU",
+    "category": "DCU - Film",
     "cover": "https://pad.mymovies.it/filmclub/2004/08/003/locandina.jpg",
     "duration": "2h 20m",
     "trailer": "https://youtu.be/KCq4ES_kq2g?si=IYl4_15Zb_KjVFyW",
@@ -1323,7 +1261,7 @@
   },
   {
     "title": "Il Cavaliere Oscuro",
-    "category": "DCU",
+    "category": "DCU - Film",
     "cover": "https://pad.mymovies.it/filmclub/2007/02/131/locandina.jpg",
     "duration": "2h 32m",
     "trailer": "https://youtu.be/yqcDBdk8wpo?si=nWP9qxNDtna1pqzh",
@@ -1331,27 +1269,47 @@
   },
   {
     "title": "Il Cavaliere Oscuro - Il Ritorno",
-    "category": "DCU",
+    "category": "DCU - Film",
     "cover": "https://www.ibs.it/images/5051891072923_0_0_536_0_75.jpg",
     "duration": "2h 44m",
     "trailer": "https://youtu.be/UwU4WpPRSvA?si=64uadplDeaj63SR3",
     "plot": "Otto anni dopo, Batman torna per difendere Gotham dalla minaccia brutale di Bane."
   },
   {
+    "title": "Clayface",
+    "category": "DCU - Film",
+    "cover": "https://mr.comingsoon.it/imgdb/locandine/big/67732.jpg",
+    "duration": "TBA",
+    "trailer": "https://www.youtube.com/watch?v=ouO_48WIkaw",
+    "plot": "Racconta la terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta."
+  },
+  {
+    "___SEZIONE___": "==============================================================================================================================================================",
+    "___TITOLO___":  "          DCU - SERIE TV                ",
+    "___SEZIONE___": "=============================================================================================================================================================="
+  },
+  {
+    "title": "Peacemaker (serie tv)",
+    "category": "DCU - Serie TV",
+    "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-OwYNITnyUw2cVifg3KZl3OgDyB_fnv63-A&s",
+    "duration": "2 Stagioni",
+    "trailer": "https://youtu.be/zkkTbW3HCd8?si=_wXAgf1zeSGcUS6l",
+    "plot": "Le origini di un supereroe così dedito alla pace mondiale che è disposto a uccidere per ottenerla."
+  },
+  {
+    "title": "Lanterns (serie tv)",
+    "category": "DCU - Serie TV",
+    "cover": "https://m.media-amazon.com/images/M/MV5BNTRiYzEwNWYtNTIxMi00OWZiLWI3ZjItYzI3ODYzNzc4MGIzXkEyXkFqcGc@._V1_.jpg",
+    "duration": "1 Stagione",
+    "trailer": "https://www.youtube.com/watch?v=WwqZP1yzwSU",
+    "plot": "Due poliziotti intergalattici, la leggendaria Lanterna Verde Hal Jordan e la nuova recluta John Stewart, indagano su un oscuro omicidio nel cuore degli Stati Uniti che li trascina in una vasta cospirazione terrestre."
+  },
+  {
     "title": "The Penguin (serie tv)",
-    "category": "DCU",
+    "category": "DCU - Serie TV",
     "cover": "https://m.media-amazon.com/images/M/MV5BYmU3MzYzOWEtOTdkZi00YzA1LTliMzQtNDdiZDBjY2FiNmFlXkEyXkFqcGc@._V1_.jpg",
     "duration": "1 Stagione",
     "trailer": "https://youtu.be/wn7y3t5Fc6E?si=b84wcZnBBOraO7Af",
     "plot": "L'ascesa di Oswald Cobblepot nel mondo criminale di Gotham City dopo gli eventi di The Batman."
-  },
-  {
-    "title": "Clayface",
-    "category": "DCU",
-    "cover": "https://mr.comingsoon.it/imgdb/locandine/big/67732.jpg",
-    "duration": "TBA",
-    "trailer": "https://www.youtube.com/watch?v=ouO_48WIkaw",
-    "plot": "Racconta la terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta.",
-    "in_arrivo": true
   }
 ]
